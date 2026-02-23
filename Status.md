@@ -4,20 +4,22 @@
 
 ---
 
-## Current Phase: 1 → 2 Transition
+## Current Phase: 1 (Conditionally Certified) → 2 Transition
 
 ```
-Phase 1 [████████████████████] 100%  Discovery & Planning   ✅ COMPLETE
-Phase 2 [░░░░░░░░░░░░░░░░░░░░]   0%  Skeleton Stack         🔄 STARTING
+Phase 1 [██████████████████░░]  95%  Discovery & Planning   ⚠️ CONDITIONALLY CERTIFIED
+Phase 2 [░░░░░░░░░░░░░░░░░░░░]   0%  Skeleton Stack         🔄 BLOCKED on Phase 1 corrections
 Phase 3 [░░░░░░░░░░░░░░░░░░░░]   0%  Rule Engine & Forward  ⏳ PLANNED
 Phase 4 [░░░░░░░░░░░░░░░░░░░░]   0%  Hardening & Deployment ⏳ PLANNED
 ```
 
+> **Certification audit completed 2026-02-23.** See [Phase 1 Certification Report](Phase-1-Certification) for full findings. Two blocking governance deficiencies must be resolved before Phase 2 starts: [#27](https://github.com/rainbowkillah/tiktok-live-platform/issues/27) (peer review sign-off on test-plan.md and fixtures.md) and [#28](https://github.com/rainbowkillah/tiktok-live-platform/issues/28) (formal review verdicts on Issues #5, #6, #8, #9, #10).
+
 ---
 
-## Phase 1 — Discovery & Planning ✅
+## Phase 1 — Discovery & Planning ⚠️ Conditionally Certified
 
-All Phase 1 deliverables are complete and approved.
+All Phase 1 artifacts are authored and technically sound. Governance corrections required -- see [Certification Report](Phase-1-Certification).
 
 ### Deliverables
 
@@ -31,8 +33,8 @@ All Phase 1 deliverables are complete and approved.
 | Threat model | Gemini | ✅ Approved | [threat-model.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/threat-model.md) |
 | UI flows | Gemini | ✅ Approved | [ui-flows.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/ui-flows.md) |
 | Privacy policy | Gemini | ✅ Approved | [privacy-policy.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/privacy-policy.md) |
-| Test plan | Copilot | ✅ Approved | [test-plan.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/test-plan.md) |
-| Fixtures guide | Copilot | ✅ Approved | [fixtures.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/fixtures.md) |
+| Test plan | Copilot | ⚠️ Draft -- Pending Review ([#27](https://github.com/rainbowkillah/tiktok-live-platform/issues/27)) | [test-plan.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/test-plan.md) |
+| Fixtures guide | Copilot | ⚠️ Draft -- Pending Review ([#27](https://github.com/rainbowkillah/tiktok-live-platform/issues/27)) | [fixtures.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/fixtures.md) |
 | Event fixture files (13 types) | Copilot | ✅ Complete | [src/fixtures/](https://github.com/rainbowkillah/tiktok-live-platform/tree/master/src/fixtures) |
 | Fixture validator (`validate-fixtures.js`) | Copilot | ✅ Complete | [validate-fixtures.js](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/src/validate-fixtures.js) |
 
@@ -43,7 +45,7 @@ All Phase 1 deliverables are complete and approved.
 - [x] Trigger-type ID mapping (CHAT=1 … RAW=13) is defined and stable
 - [x] Replayability is architecturally designed (session replay via `--replay-session` and `POST /sessions/:id/replay`)
 - [x] Risks and privacy concerns are documented (11 risks in risk register, privacy policy drafted)
-- [x] All agents have reviewed and signed off
+- [ ] All agents have reviewed and signed off -- **BLOCKED**: Issues #5, #6, #8, #9, #10 lack formal review verdicts ([#28](https://github.com/rainbowkillah/tiktok-live-platform/issues/28))
 
 ---
 
