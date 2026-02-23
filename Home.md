@@ -2,7 +2,7 @@
 
 > Production-ready event platform for ingesting, normalizing, storing, and acting on TikTok LIVE stream events.
 
-**Status:** Phase 1 conditionally certified — Phase 2 blocked on governance corrections ([Certification Report](Phase-1-Certification)) &nbsp;|&nbsp; [Project Board](https://github.com/users/rainbowkillah/projects/15/views/2) &nbsp;|&nbsp; [Issues](https://github.com/rainbowkillah/tiktok-live-platform/issues) &nbsp;|&nbsp; [Roadmap](https://github.com/users/rainbowkillah/projects/15/views/1)
+**Status:** Phase 1 CERTIFIED -- Phase 2 authorized ([Certification Report](Phase-1-Certification)) &nbsp;|&nbsp; [Project Board](https://github.com/users/rainbowkillah/projects/15/views/2) &nbsp;|&nbsp; [Issues](https://github.com/rainbowkillah/tiktok-live-platform/issues) &nbsp;|&nbsp; [Roadmap](https://github.com/users/rainbowkillah/projects/15/views/1)
 
 ---
 
@@ -86,8 +86,8 @@ TikTok LIVE (WebSocket / Euler WS API)
 
 | Phase | Name | Status | Gate |
 |-------|------|--------|------|
-| **1** | Discovery & Planning | ⚠️ Conditionally Certified | Governance corrections required ([#27](https://github.com/rainbowkillah/tiktok-live-platform/issues/27), [#28](https://github.com/rainbowkillah/tiktok-live-platform/issues/28)) |
-| **2** | Skeleton Stack | 🔄 Next | Demo: connect → normalize → store → UI live feed |
+| **1** | Discovery & Planning | CERTIFIED | All artifacts reviewed, governance verified ([Report](Phase-1-Certification)) |
+| **2** | Skeleton Stack | AUTHORIZED | Demo: connect -> normalize -> store -> UI live feed |
 | **3** | Rule Engine & Forwarder | ⏳ Planned | Moderator creates a rule, triggers it, sees audit log |
 | **4** | Hardening & Deployment | ⏳ Planned | Clean CI, reproducible deploy, runbooks done |
 

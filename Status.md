@@ -4,69 +4,69 @@
 
 ---
 
-## Current Phase: 1 (Conditionally Certified) → 2 Transition
+## Current Phase: 2 (Skeleton Stack)
 
 ```
-Phase 1 [██████████████████░░]  95%  Discovery & Planning   ⚠️ CONDITIONALLY CERTIFIED
-Phase 2 [░░░░░░░░░░░░░░░░░░░░]   0%  Skeleton Stack         🔄 BLOCKED on Phase 1 corrections
-Phase 3 [░░░░░░░░░░░░░░░░░░░░]   0%  Rule Engine & Forward  ⏳ PLANNED
-Phase 4 [░░░░░░░░░░░░░░░░░░░░]   0%  Hardening & Deployment ⏳ PLANNED
+Phase 1 [████████████████████] 100%  Discovery & Planning   CERTIFIED
+Phase 2 [░░░░░░░░░░░░░░░░░░░░]   0%  Skeleton Stack         AUTHORIZED
+Phase 3 [░░░░░░░░░░░░░░░░░░░░]   0%  Rule Engine & Forward  PLANNED
+Phase 4 [░░░░░░░░░░░░░░░░░░░░]   0%  Hardening & Deployment PLANNED
 ```
 
-> **Certification audit completed 2026-02-23.** See [Phase 1 Certification Report](Phase-1-Certification) for full findings. Two blocking governance deficiencies must be resolved before Phase 2 starts: [#27](https://github.com/rainbowkillah/tiktok-live-platform/issues/27) (peer review sign-off on test-plan.md and fixtures.md) and [#28](https://github.com/rainbowkillah/tiktok-live-platform/issues/28) (formal review verdicts on Issues #5, #6, #8, #9, #10).
+> **Phase 1 fully certified on 2026-02-23.** See [Phase 1 Certification Report](Phase-1-Certification) for full audit findings. All blocking deficiencies from the initial conditional certification have been resolved (Issues #27-#30). Phase 2 implementation work is authorized to begin.
 
 ---
 
-## Phase 1 — Discovery & Planning ⚠️ Conditionally Certified
+## Phase 1 -- Discovery & Planning -- CERTIFIED
 
-All Phase 1 artifacts are authored and technically sound. Governance corrections required -- see [Certification Report](Phase-1-Certification).
+All Phase 1 artifacts are authored, peer-reviewed, and governance-tracked. See [Certification Report](Phase-1-Certification).
 
 ### Deliverables
 
 | Deliverable | Owner | Status | Doc |
 |-------------|-------|--------|-----|
-| System architecture | Claude | ✅ Approved | [architecture.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/architecture.md) |
-| UnifiedEvent v1 JSON Schema | Claude | ✅ Approved | [unified-event.v1.schema.json](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/contracts/unified-event.v1.schema.json) |
-| UnifiedEvent TypeScript types | Claude | ✅ Approved | [unified-event.ts](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/src/types/unified-event.ts) |
-| Storage model | Claude | ✅ Approved | [storage.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/storage.md) |
-| Decision log | All agents | ✅ Living doc | [decision-log.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/decision-log.md) |
-| Threat model | Gemini | ✅ Approved | [threat-model.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/threat-model.md) |
-| UI flows | Gemini | ✅ Approved | [ui-flows.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/ui-flows.md) |
-| Privacy policy | Gemini | ✅ Approved | [privacy-policy.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/privacy-policy.md) |
-| Test plan | Copilot | ⚠️ Draft -- Pending Review ([#27](https://github.com/rainbowkillah/tiktok-live-platform/issues/27)) | [test-plan.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/test-plan.md) |
-| Fixtures guide | Copilot | ⚠️ Draft -- Pending Review ([#27](https://github.com/rainbowkillah/tiktok-live-platform/issues/27)) | [fixtures.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/fixtures.md) |
-| Event fixture files (13 types) | Copilot | ✅ Complete | [src/fixtures/](https://github.com/rainbowkillah/tiktok-live-platform/tree/master/src/fixtures) |
-| Fixture validator (`validate-fixtures.js`) | Copilot | ✅ Complete | [validate-fixtures.js](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/src/validate-fixtures.js) |
+| System architecture | Claude | Approved | [architecture.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/architecture.md) |
+| UnifiedEvent v1 JSON Schema | Claude | Approved | [unified-event.v1.schema.json](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/contracts/unified-event.v1.schema.json) |
+| UnifiedEvent TypeScript types | Claude | Approved | [unified-event.ts](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/src/types/unified-event.ts) |
+| Storage model | Claude | Approved | [storage.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/storage.md) |
+| Decision log | All agents | Living doc | [decision-log.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/decision-log.md) |
+| Threat model | Gemini | Approved | [threat-model.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/threat-model.md) |
+| UI flows | Gemini | Approved | [ui-flows.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/ui-flows.md) |
+| Privacy policy | Gemini | Approved | [privacy-policy.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/privacy-policy.md) |
+| Test plan | Copilot | Approved | [test-plan.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/test-plan.md) |
+| Fixtures guide | Copilot | Approved | [fixtures.md](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/fixtures.md) |
+| Event fixture files (13 types) | Copilot | Complete | [src/fixtures/](https://github.com/rainbowkillah/tiktok-live-platform/tree/master/src/fixtures) |
+| Fixture validator (`validate-fixtures.js`) | Copilot | Complete | [validate-fixtures.js](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/src/validate-fixtures.js) |
 
-### Phase 1 Gate Criteria — All Met
+### Phase 1 Gate Criteria -- All Met
 
 - [x] UnifiedEvent v1 covers all canonical event types (CHAT, GIFT, LIKE, FOLLOW, SHARE, JOIN, SUBSCRIBE, EMOTE, BATTLE, CONNECTED, DISCONNECTED, ERROR, RAW)
 - [x] Placeholder strategy (`{username}`, `{giftName}`, `{coins}`, etc.) is explicit in schema and types
-- [x] Trigger-type ID mapping (CHAT=1 … RAW=13) is defined and stable
+- [x] Trigger-type ID mapping (CHAT=1 ... RAW=13) is defined and stable
 - [x] Replayability is architecturally designed (session replay via `--replay-session` and `POST /sessions/:id/replay`)
 - [x] Risks and privacy concerns are documented (11 risks in risk register, privacy policy drafted)
-- [ ] All agents have reviewed and signed off -- **BLOCKED**: Issues #5, #6, #8, #9, #10 lack formal review verdicts ([#28](https://github.com/rainbowkillah/tiktok-live-platform/issues/28))
+- [x] All agents have reviewed and signed off -- formal review verdicts recorded on all deliverable issues
 
 ---
 
-## Phase 2 — Skeleton Stack 🔄
+## Phase 2 -- Skeleton Stack -- AUTHORIZED
 
-**Target**: A working vertical slice — connect to TikTok LIVE (or mock), normalize events, store them, and display them in the Web UI.
+**Target**: A working vertical slice -- connect to TikTok LIVE (or mock), normalize events, store them, and display them in the Web UI.
 
 ### Targets
 
 | Deliverable | Owner | Status | Notes |
 |-------------|-------|--------|-------|
-| `docker-compose.yml` | Copilot | ⏳ Not started | Postgres, Redis, all 5 services, UI |
-| `docker-compose.test.yml` | Copilot | ⏳ Not started | Ephemeral Postgres/Redis, `INGEST_PROVIDER=mock` |
-| Ingest service | Codex | ⏳ Not started | `direct` + `euler` providers, publishes to `ttlc:raw` |
-| Normalizer service | Codex | ⏳ Not started | Consumer group on `ttlc:raw`, publishes UnifiedEvent to `ttlc:events` |
-| Storage-writer service | Codex | ⏳ Not started | Appends to Postgres, deduplicates on `eventId` |
-| API service (REST + SSE) | Codex | ⏳ Not started | `GET /streams/:id/events` SSE, `GET /health`, session replay |
-| Web UI (EventFeed) | Codex/Gemini | 🔄 Scaffolded | React+Vite skeleton exists; needs real SSE wiring |
-| Session replay | Codex | ⏳ Not started | `--replay-session <id>` CLI flag + `POST /sessions/:id/replay` |
-| Integration tests | Copilot | ⏳ Not started | Full pipeline via `INGEST_PROVIDER=mock` |
-| Postman collection | Copilot | ⏳ Not started | API contract tests |
+| `docker-compose.yml` | Copilot | Not started | Postgres, Redis, all 5 services, UI |
+| `docker-compose.test.yml` | Copilot | Not started | Ephemeral Postgres/Redis, `INGEST_PROVIDER=mock` |
+| Ingest service | Codex | Not started | `direct` + `euler` providers, publishes to `ttlc:raw` |
+| Normalizer service | Codex | Not started | Consumer group on `ttlc:raw`, publishes UnifiedEvent to `ttlc:events` |
+| Storage-writer service | Codex | Not started | Appends to Postgres, deduplicates on `eventId` |
+| API service (REST + SSE) | Codex | Not started | `GET /streams/:id/events` SSE, `GET /health`, session replay |
+| Web UI (EventFeed) | Codex/Gemini | Scaffolded | React+Vite skeleton exists; needs real SSE wiring |
+| Session replay | Codex | Not started | `--replay-session <id>` CLI flag + `POST /sessions/:id/replay` |
+| Integration tests | Copilot | Not started | Full pipeline via `INGEST_PROVIDER=mock` |
+| Postman collection | Copilot | Not started | API contract tests |
 
 ### Phase 2 Gate
 
@@ -74,7 +74,7 @@ All Phase 1 artifacts are authored and technically sound. Governance corrections
 
 ---
 
-## Phase 3 — Rule Engine & Streamer Forwarder ⏳
+## Phase 3 -- Rule Engine & Streamer Forwarder -- PLANNED
 
 **Target**: Moderators can create rules with template placeholders, test them, and see the resulting audit log. Events are forwarded to the Euler Stream API with retry.
 
@@ -93,11 +93,11 @@ All Phase 1 artifacts are authored and technically sound. Governance corrections
 
 ### Phase 3 Gate
 
-> Moderator creates a rule (e.g., "announce `{username}` sent `{giftCount}` × `{giftName}` worth `{coins}` coins"), triggers it via replay, and sees the action appear in the audit log.
+> Moderator creates a rule (e.g., "announce `{username}` sent `{giftCount}` x `{giftName}` worth `{coins}` coins"), triggers it via replay, and sees the action appear in the audit log.
 
 ---
 
-## Phase 4 — Hardening & Deployment ⏳
+## Phase 4 -- Hardening & Deployment -- PLANNED
 
 **Target**: Production-ready. Clean CI, reproducible cloud deployment, complete runbooks.
 
@@ -105,7 +105,7 @@ All Phase 1 artifacts are authored and technically sound. Governance corrections
 
 - API rate limiting and abuse detection on all endpoints
 - Metrics dashboards (Redis consumer lag, Postgres write throughput, DLQ depth)
-- GitHub Actions CI pipeline (contract validation → unit tests → integration tests → DLQ smoke test → health check)
+- GitHub Actions CI pipeline (contract validation -> unit tests -> integration tests -> DLQ smoke test -> health check)
 - Cloudflare Workers / Vercel deployment for API and UI
 - Neon / Supabase managed Postgres + Upstash Redis for production
 - Fly.io or Railway for long-running ingest + normalizer services
@@ -145,7 +145,7 @@ All Phase 1 artifacts are authored and technically sound. Governance corrections
 | R-10 | User PII stored indefinitely | Medium | Medium | Planned: 90-day retention, user deletion endpoint |
 | R-11 | API endpoint abuse / DoS | Medium | High | Planned: rate limiting in Phase 4 |
 
-Full details in [docs/architecture.md — Risk Register](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/architecture.md#7-risk-register).
+Full details in [docs/architecture.md -- Risk Register](https://github.com/rainbowkillah/tiktok-live-platform/blob/master/docs/architecture.md#7-risk-register).
 
 ---
 
